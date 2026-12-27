@@ -1,6 +1,6 @@
 # Deposit Relay
 
-<!-- DEMO_VIDEO -->
+https://github.com/user-attachments/assets/8993858f-fabe-4741-8748-0ceadb4c10b9
 
 When one flatmate replaces another, the newcomer pays the leaver for their share of the rent deposit,
 the share changes name, and the landlord's total never moves. One Soroban contract per flat, on
